@@ -1,0 +1,39 @@
+{
+  "name": "pos-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "seed": "node seeders/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Skill Test**.",
+  "dependencies": {
+    "@turf/distance": "^7.4.0",
+    "@turf/helpers": "^7.4.0",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.2.0",
+    "http-errors": "^2.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "node-gyp": "^12.2.0",
+    "nodemon": "^3.1.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stradeai7/backend-lovebirds.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/stradeai7/backend-lovebirds/issues"
+  },
+  "homepage": "https://github.com/stradeai7/backend-lovebirds#readme"
+}

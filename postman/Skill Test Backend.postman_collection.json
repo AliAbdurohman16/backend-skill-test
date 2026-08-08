@@ -1,0 +1,1718 @@
+{
+  "info": {
+    "_postman_id": "3db2289e-0c31-4e3f-8001-74ab71d9ee6b",
+    "name": "Skill Test Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "11286069",
+    "_collection_link": "https://go.postman.co/collection/11286069-3db2289e-0c31-4e3f-8001-74ab71d9ee6b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"fullname\": \"Bos Truck\",\n    \"username\": \"bostruck\",\n    \"password\": \"Bosstruck12345!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/auth/register",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 201 Register",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"fullname\": \"Ali Abdurohman\",\n    \"username\": \"aliabdurohman16\",\n    \"password\": \"Ali12345!\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/auth/register",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "227"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"e3-s8Lpiap5YMP1T8/99rAgL/EegJU\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 06:13:59 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"User registered successfully\",\n    \"data\": {\n        \"id\": \"6a76c9273c88bc4780fc1ddd\",\n        \"fullname\": \"Ali Abdurohman\",\n        \"username\": \"aliabdurohman16\",\n        \"createdAt\": \"2026-08-08 13:13:59\",\n        \"updatedAt\": \"2026-08-08 13:13:59\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"username\": \"aliabdurohman16\",\n    \"password\": \"Ali12345!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/auth/login",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"username\": \"aliabdurohman16\",\n    \"password\": \"Ali12345!\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/auth/login",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "308"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"134-nr+87oAX+k0z7ElyT+lgq+byZX8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 06:15:22 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"User logged in successfully\",\n    \"data\": {\n        \"token\": \"128e11ecdec5292a7e2044ff88d67c811413b234f22ad3a1d412caa1c510068d6f5a459ffe2916d69e9d0055a0d7d287\",\n        \"expiresAt\": \"2026-08-15 13:15:22\",\n        \"user\": {\n            \"id\": \"6a76c9273c88bc4780fc1ddd\",\n            \"fullname\": \"Ali Abdurohman\",\n            \"username\": \"aliabdurohman16\"\n        }\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "128e11ecdec5292a7e2044ff88d67c811413b234f22ad3a1d412caa1c510068d6f5a459ffe2916d69e9d0055a0d7d287",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/auth/logout",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Logout",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/auth/logout",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "61"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3d-dOpBAULxHtr7+aIW1TeWWSR6pVo\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 06:16:13 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"User logged out successfully\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Change Password",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "0f0a37d563063ae4040aa801f302d720ba1ec228880eadb336f643323789d56bed2167a7a1fcfb108ee24793c31ffecf",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"currentPassword\": \"BossTruck12345!\",\n  \"newPassword\": \"Bosstruck12345!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/auth/users/password",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "users",
+                "password"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Change Password",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"currentPassword\": \"BossTruck12345!\",\n  \"newPassword\": \"Bosstruck12345!\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/auth/users/password",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "auth",
+                    "users",
+                    "password"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "84"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"54-aKq0hGazePvUOg8TSJ/8gZE6Asg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:02:56 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Password changed successfully. Please log in again.\"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Truck",
+      "item": [
+        {
+          "name": "Get Trucks",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/trucks",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Get Trucks",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/trucks",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "486"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1e6-RDAddzpKdarqrwnAvcMGAfrrjhQ\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:22:15 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"All trucks retrieved successfully.\",\n    \"pagination\": {\n        \"totalTrucks\": 1,\n        \"currentPage\": 1,\n        \"totalPages\": 1,\n        \"limit\": 10,\n        \"hasNextPage\": false,\n        \"hasPrevPage\": false,\n        \"nextPageUrl\": null,\n        \"prevPageUrl\": null\n    },\n    \"data\": [\n        {\n            \"location\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.8456,\n                    -6.2088\n                ]\n            },\n            \"_id\": \"6a76ff579151df83a821791a\",\n            \"policeNumber\": \"B 1234 ABC\",\n            \"truckType\": \"Box Truck\",\n            \"owner\": \"6a76fd181fd404efd9078f35\",\n            \"createdAt\": \"2026-08-08 17:05:11\",\n            \"updatedAt\": \"2026-08-08 17:05:11\",\n            \"__v\": 0\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create Truck",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"policeNumber\": \"B 1234 ABC\",\n  \"truckType\": \"Box Truck\",\n  \"location\": {\n    \"lat\": -6.2088,\n    \"lng\": 106.8456\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/trucks",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 201 Create Truck",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"policeNumber\": \"B 1234 ABC\",\n  \"truckType\": \"Box Truck\",\n  \"location\": {\n    \"lat\": -6.2088,\n    \"lng\": 106.8456\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/trucks",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "325"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"145-Hc0gDYqyKLXxRQla9yVWjEvbphA\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:05:11 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck created successfully\",\n    \"data\": {\n        \"policeNumber\": \"B 1234 ABC\",\n        \"truckType\": \"Box Truck\",\n        \"location\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.8456,\n                -6.2088\n            ]\n        },\n        \"owner\": \"6a76fd181fd404efd9078f35\",\n        \"_id\": \"6a76ff579151df83a821791a\",\n        \"createdAt\": \"2026-08-08 17:05:11\",\n        \"updatedAt\": \"2026-08-08 17:05:11\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Truck",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/trucks/{{truckId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks",
+                "{{truckId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Get Truck",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "328"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"148-fIyZdNn8vpT/10uXuBrpcWkj2Ws\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:23:34 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck retrieved successfully.\",\n    \"data\": {\n        \"location\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.8456,\n                -6.2088\n            ]\n        },\n        \"_id\": \"6a76ff579151df83a821791a\",\n        \"policeNumber\": \"B 1234 ABC\",\n        \"truckType\": \"Box Truck\",\n        \"owner\": \"6a76fd181fd404efd9078f35\",\n        \"createdAt\": \"2026-08-08 17:05:11\",\n        \"updatedAt\": \"2026-08-08 17:05:11\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Truck",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"policeNumber\": \"B 4567 ABC\",\n  \"truckType\": \"Truck Container\",\n  \"location\": {\n    \"lat\": -6.2088,\n    \"lng\": 106.8456\n  }\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/trucks/{{truckId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks",
+                "{{truckId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Update Truck",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"policeNumber\": \"B 4567 ABC\",\n  \"truckType\": \"Truck Container\",\n  \"location\": {\n    \"lat\": -6.2088,\n    \"lng\": 106.8456\n  }\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "332"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"14c-D07NByLbnTWbFWGZZXK7HWbECSI\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:25:21 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck updated successfully.\",\n    \"data\": {\n        \"location\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.8456,\n                -6.2088\n            ]\n        },\n        \"_id\": \"6a76ff579151df83a821791a\",\n        \"policeNumber\": \"B 4567 ABC\",\n        \"truckType\": \"Truck Container\",\n        \"owner\": \"6a76fd181fd404efd9078f35\",\n        \"createdAt\": \"2026-08-08 17:05:11\",\n        \"updatedAt\": \"2026-08-08 17:25:21\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/trucks/{{truckId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks",
+                "{{truckId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Truck Location",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"lat\": -6.181,\n    \"lng\": 106.865\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/trucks/{{truckId}}/location",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks",
+                "{{truckId}}",
+                "location"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Update Truck Location",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"lat\": -6.175392,\n  \"lng\": 106.824964\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}/location",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}",
+                    "location"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "370"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"172-nQKznv36Ols7jeMQ0VQFvi2vK6o\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:27:47 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck location updated successfully\",\n    \"data\": {\n        \"truck\": {\n            \"location\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.824964,\n                    -6.175392\n                ]\n            },\n            \"_id\": \"6a76ff579151df83a821791a\",\n            \"policeNumber\": \"B 4567 ABC\",\n            \"truckType\": \"Truck Container\",\n            \"owner\": \"6a76fd181fd404efd9078f35\",\n            \"createdAt\": \"2026-08-08 17:05:11\",\n            \"updatedAt\": \"2026-08-08 17:27:47\",\n            \"__v\": 0\n        },\n        \"geofence\": null\n    }\n}"
+            },
+            {
+              "name": "Response 200 Update Truck Location Arrival",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"lat\": -6.1751,\n    \"lng\": 106.865\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}/location",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}",
+                    "location"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "480"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1e0-wAceE2nFUgvpVTs4im+NwPvDkmk\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:41:16 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck location updated successfully\",\n    \"data\": {\n        \"truck\": {\n            \"location\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.865,\n                    -6.1751\n                ]\n            },\n            \"_id\": \"6a76ff579151df83a821791a\",\n            \"policeNumber\": \"B 4567 ABC\",\n            \"truckType\": \"Truck Container\",\n            \"owner\": \"6a76fd181fd404efd9078f35\",\n            \"createdAt\": \"2026-08-08 17:05:11\",\n            \"updatedAt\": \"2026-08-08 17:41:16\",\n            \"__v\": 0\n        },\n        \"order\": {\n            \"id\": \"6a7704fb5207f8cd31e91212\",\n            \"status\": \"created\"\n        },\n        \"geofence\": {\n            \"distanceMeters\": 0,\n            \"isInside\": true,\n            \"eventType\": \"arrival\"\n        }\n    }\n}"
+            },
+            {
+              "name": "Response 200 Update Truck Location Departure",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"lat\": -6.181,\n    \"lng\": 106.865\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}/location",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}",
+                    "location"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "498"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1f2-08x6g5kkfZ+HUx2S3F7ispL4KNE\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:44:15 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Truck location updated successfully\",\n    \"data\": {\n        \"truck\": {\n            \"location\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.865,\n                    -6.181\n                ]\n            },\n            \"_id\": \"6a76ff579151df83a821791a\",\n            \"policeNumber\": \"B 4567 ABC\",\n            \"truckType\": \"Truck Container\",\n            \"owner\": \"6a76fd181fd404efd9078f35\",\n            \"createdAt\": \"2026-08-08 17:05:11\",\n            \"updatedAt\": \"2026-08-08 17:44:15\",\n            \"__v\": 0\n        },\n        \"order\": {\n            \"id\": \"6a7704fb5207f8cd31e91212\",\n            \"status\": \"created\"\n        },\n        \"geofence\": {\n            \"distanceMeters\": 656.0509733778954,\n            \"isInside\": false,\n            \"eventType\": \"departure\"\n        }\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Truck Order Distance",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/trucks/{{truckId}}/orders/{{orderId}}/distance",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "trucks",
+                "{{truckId}}",
+                "orders",
+                "{{orderId}}",
+                "distance"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Get Truck Order Distance",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/trucks/{{truckId}}/orders/{{orderId}}/distance",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "trucks",
+                    "{{truckId}}",
+                    "orders",
+                    "{{orderId}}",
+                    "distance"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "234"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"ea-vJUtm0G1UrY50CjqxV3mTMQrlYE\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:31:37 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Distance between truck and order destination calculated successfully.\",\n    \"data\": {\n        \"truckId\": \"6a76ff579151df83a821791a\",\n        \"orderId\": \"6a7704fb5207f8cd31e91212\",\n        \"distance\": {\n            \"meters\": 4426.09,\n            \"kilometers\": 4.426\n        }\n    }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "item": [
+        {
+          "name": "Get Orders",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/orders",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Get Orders",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/orders",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "640"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"280-NOWtn87HEiI72rytfzmnRucN064\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:09:56 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"All orders retrieved successfully.\",\n    \"pagination\": {\n        \"totalOrders\": 1,\n        \"currentPage\": 1,\n        \"totalPages\": 1,\n        \"limit\": 10,\n        \"hasNextPage\": false,\n        \"hasPrevPage\": false,\n        \"nextPageUrl\": null,\n        \"prevPageUrl\": null\n    },\n    \"data\": [\n        {\n            \"destination\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.865,\n                    -6.1751\n                ]\n            },\n            \"_id\": \"6a7700079151df83a8217927\",\n            \"status\": \"created\",\n            \"item\": \"Electronic Equipment\",\n            \"user\": \"6a76fd181fd404efd9078f35\",\n            \"truck\": {\n                \"location\": {\n                    \"type\": \"Point\",\n                    \"coordinates\": [\n                        106.8456,\n                        -6.2088\n                    ]\n                },\n                \"_id\": \"6a76ff579151df83a821791a\",\n                \"policeNumber\": \"B 1234 ABC\",\n                \"truckType\": \"Box Truck\"\n            },\n            \"createdAt\": \"2026-08-08 17:08:07\",\n            \"updatedAt\": \"2026-08-08 17:08:07\",\n            \"__v\": 0\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create Order",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"item\": \"Electronic Equipment\",\n  \"destination\": {\n    \"lat\": -6.1751,\n    \"lng\": 106.865\n  },\n  \"truck\": \"6a76ff579151df83a821791a\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/orders",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 201 Create Order",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"item\": \"Electronic Equipment\",\n  \"destination\": {\n    \"lat\": -6.1751,\n    \"lng\": 106.865\n  },\n  \"truck\": \"6a76ff579151df83a821791a\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/orders",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "358"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"166-tyXvNdXFTrzuNKIijPuadkvyOf8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:08:07 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order created successfully\",\n    \"data\": {\n        \"status\": \"created\",\n        \"item\": \"Electronic Equipment\",\n        \"destination\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.865,\n                -6.1751\n            ]\n        },\n        \"user\": \"6a76fd181fd404efd9078f35\",\n        \"truck\": \"6a76ff579151df83a821791a\",\n        \"_id\": \"6a7700079151df83a8217927\",\n        \"createdAt\": \"2026-08-08 17:08:07\",\n        \"updatedAt\": \"2026-08-08 17:08:07\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Order",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/orders/{{orderId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "{{orderId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Get Order",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/orders/{{orderId}}",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders",
+                    "{{orderId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "482"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1e2-H+b25z6KR1Fs+b7ZPVgwaD3JhzM\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:12:48 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order retrieved successfully.\",\n    \"data\": {\n        \"destination\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.865,\n                -6.1751\n            ]\n        },\n        \"_id\": \"6a7700079151df83a8217927\",\n        \"status\": \"created\",\n        \"item\": \"Electronic Equipment\",\n        \"user\": \"6a76fd181fd404efd9078f35\",\n        \"truck\": {\n            \"location\": {\n                \"type\": \"Point\",\n                \"coordinates\": [\n                    106.8456,\n                    -6.2088\n                ]\n            },\n            \"_id\": \"6a76ff579151df83a821791a\",\n            \"policeNumber\": \"B 1234 ABC\",\n            \"truckType\": \"Box Truck\"\n        },\n        \"createdAt\": \"2026-08-08 17:08:07\",\n        \"updatedAt\": \"2026-08-08 17:08:07\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Order",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"item\": \"Electronic Equipment Update\",\n  \"destination\": {\n    \"lat\": -6.1751,\n    \"lng\": 106.865\n  },\n  \"truck\": \"6a76ff579151df83a821791a\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/orders/{{orderId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "{{orderId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Update Order",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"item\": \"Electronic Equipment Update\",\n  \"destination\": {\n    \"lat\": -6.1751,\n    \"lng\": 106.865\n  },\n  \"truck\": \"6a76ff579151df83a821791a\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/orders/{{orderId}}",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders",
+                    "{{orderId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "366"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"16e-OJ6ly3KSebKeb8iLc2F7m3V9zBw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:16:28 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order updated successfully.\",\n    \"data\": {\n        \"destination\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.865,\n                -6.1751\n            ]\n        },\n        \"_id\": \"6a7700079151df83a8217927\",\n        \"status\": \"created\",\n        \"item\": \"Electronic Equipment Update\",\n        \"user\": \"6a76fd181fd404efd9078f35\",\n        \"truck\": \"6a76ff579151df83a821791a\",\n        \"createdAt\": \"2026-08-08 17:08:07\",\n        \"updatedAt\": \"2026-08-08 17:16:28\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/orders/{{orderId}}",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "{{orderId}}"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Delete",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{url}}/api/orders/{{orderId}}",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders",
+                    "{{orderId}}"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "60"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3c-h4oSHSVWIp/UYAHPlID0MQlAn5E\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:20:56 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order deleted successfully.\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Order Status",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "3d42d36552cdc3535162a6c6db609364052c3609ea48c4daaa543fee8d9f60ee4474cc26db448e0f23b29e9968f3fafd",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"start\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/orders/{{orderId}}/status",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "orders",
+                "{{orderId}}",
+                "status"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Response 200 Update Order Status Start",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"status\": \"start\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/orders/{{orderId}}/status",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders",
+                    "{{orderId}}",
+                    "status"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "370"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"172-05rGs3LQs+V8O2+q1wyYwhiSWlk\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:18:34 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order status updated successfully\",\n    \"data\": {\n        \"destination\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.865,\n                -6.1751\n            ]\n        },\n        \"_id\": \"6a7700079151df83a8217927\",\n        \"status\": \"start\",\n        \"item\": \"Electronic Equipment Update\",\n        \"user\": \"6a76fd181fd404efd9078f35\",\n        \"truck\": \"6a76ff579151df83a821791a\",\n        \"createdAt\": \"2026-08-08 17:08:07\",\n        \"updatedAt\": \"2026-08-08 17:18:34\",\n        \"__v\": 0\n    }\n}"
+            },
+            {
+              "name": "Response 200 Update Order Status Done",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"status\": \"done\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{url}}/api/orders/{{orderId}}/status",
+                  "host": [
+                    "{{url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "orders",
+                    "{{orderId}}",
+                    "status"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "369"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"171-ctMcX6WlmaXcIgweC3Nt89Srv/4\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 08 Aug 2026 10:19:07 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"status\": \"success\",\n    \"message\": \"Order status updated successfully\",\n    \"data\": {\n        \"destination\": {\n            \"type\": \"Point\",\n            \"coordinates\": [\n                106.865,\n                -6.1751\n            ]\n        },\n        \"_id\": \"6a7700079151df83a8217927\",\n        \"status\": \"done\",\n        \"item\": \"Electronic Equipment Update\",\n        \"user\": \"6a76fd181fd404efd9078f35\",\n        \"truck\": \"6a76ff579151df83a821791a\",\n        \"createdAt\": \"2026-08-08 17:08:07\",\n        \"updatedAt\": \"2026-08-08 17:19:07\",\n        \"__v\": 0\n    }\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
